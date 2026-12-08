@@ -7,7 +7,7 @@ The system provides separate interfaces for coordinators and participating
 teams, a NestJS API, durable PostgreSQL storage, S3-compatible object storage,
 and a browser extension that links team sessions to team-web.
 
-The repository is in Gitlab: `https://gitlab.com/proyectosoftware152938/smp_icpc`
+The repository is in Gitlab: [https://gitlab.com/proyectosoftware152938/smp_icpc](https://gitlab.com/proyectosoftware152938/smp_icpc)
 
 ## System overview
 
